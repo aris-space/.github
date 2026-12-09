@@ -26,10 +26,10 @@ ARIS gives students the opportunity to turn theory into real systems while worki
 [**Explore our open positions**](https://aris-space.ch/open-positions/)
 
 <p align="center">
-  <a href="https://aris-space.ch/team-2026-27/#Eos"><img src="assets/projects/eos.webp" alt="EOS" height="110"></a>
-  <a href="https://aris-space.ch/our-projects/medusa/"><img src="assets/projects/medusa.webp" alt="MEDUSA" height="110"></a>
-  <a href="https://aris-space.ch/soarr/"><img src="assets/projects/soarr.webp" alt="SOARR" height="110"></a>
-  <a href="https://aris-space.ch/our-projects/sparc/"><img src="assets/projects/sparc.webp" alt="SPARC" height="110"></a>
-  <a href="https://aris-space.ch/our-projects/talos/"><img src="assets/projects/talos.webp" alt="TALOS" height="110"></a>
-  <a href="https://aris-space.ch/our-projects/nautilus/"><img src="assets/projects/nautilus.webp" alt="NAUTILUS" height="110"></a>
+  <a href="https://aris-space.ch/team-2026-27/#Eos"><img src="assets/projects/eos.webp" alt="EOS" height="132"></a>
+  <a href="https://aris-space.ch/our-projects/medusa/"><img src="assets/projects/medusa.webp" alt="MEDUSA" height="132"></a>
+  <a href="https://aris-space.ch/soarr/"><img src="assets/projects/soarr.webp" alt="SOARR" height="132"></a>
+  <a href="https://aris-space.ch/our-projects/sparc/"><img src="assets/projects/sparc.webp" alt="SPARC" height="132"></a>
+  <a href="https://aris-space.ch/our-projects/talos/"><img src="assets/projects/talos.webp" alt="TALOS" height="132"></a>
+  <a href="https://aris-space.ch/our-projects/nautilus/"><img src="assets/projects/nautilus.webp" alt="NAUTILUS" height="132"></a>
 </p>
